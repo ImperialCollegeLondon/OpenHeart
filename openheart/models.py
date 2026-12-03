@@ -10,6 +10,8 @@ from pathlib import Path
 MODELS: dict = {
     # HCM short-axis cine model, nnU-Net 2d, five folds
     "hcm": {"repo_id": "ImperialCollegeLondon/OpenHeart", "subfolder": "hcm"},
+    # DCM short-axis cine model (Titin_DCM + Genscan), nnU-Net 2d, fold 0 only
+    "dcm": {"repo_id": "ImperialCollegeLondon/OpenHeart", "subfolder": "dcm"},
 }
 
 
